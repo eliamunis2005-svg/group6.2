@@ -1,0 +1,6 @@
+name=input("enter your country:")
+print(name.upper())
+print(name.lower())
+print(len(name))
+print(name.count("a"))
+print(name.replace("a","o"))
